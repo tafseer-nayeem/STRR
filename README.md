@@ -1,8 +1,7 @@
 <h1 align="center">STRR: Single Token Retention Rate</h1>
 <p align="center"><strong><a href="https://neurips.cc/virtual/2025/loc/san-diego/122433">Beyond Fertility: Analyzing STRR as a Metric for Multilingual Tokenization Evaluation</a></strong></p>
 <p align="center">
-  <a href="https://tafseer-nayeem.github.io/">Mir Tafseer Nayeem</a>* · Sawsan Alqahtani* · Md Tahmid Rahman Laskar · Tasnim Mohiuddin · M Saiful Bari<br>
-  <sub>* Equal contribution</sub>
+  <a href="https://tafseer-nayeem.github.io/">Mir Tafseer Nayeem</a> · Sawsan Alqahtani · Md Tahmid Rahman Laskar · Tasnim Mohiuddin · M Saiful Bari
 </p>
 <p align="center">
   <a href="https://neurips.cc/virtual/2025/loc/san-diego/122433"><img src="https://img.shields.io/badge/NeurIPS_2025-Workshop-19476B" alt="NeurIPS 2025 Workshop"></a>
