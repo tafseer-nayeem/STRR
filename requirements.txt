@@ -1,0 +1,7 @@
+jupyterlab
+matplotlib
+numpy
+sentencepiece
+protobuf
+tiktoken>=0.7
+transformers>=4.48,<5

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite the workshop paper if you use STRR or its word lists."
+title: "STRR: Single Token Retention Rate"
+type: software
+repository-code: "https://github.com/tafseer-nayeem/STRR"
+authors:
+  - given-names: Mir Tafseer
+    family-names: Nayeem
+  - given-names: Sawsan
+    family-names: Alqahtani
+  - given-names: Md Tahmid Rahman
+    family-names: Laskar
+  - given-names: Tasnim
+    family-names: Mohiuddin
+  - given-names: M Saiful
+    family-names: Bari
+preferred-citation:
+  type: conference-paper
+  title: "Beyond Fertility: Analyzing STRR as a Metric for Multilingual Tokenization Evaluation"
+  authors:
+    - given-names: Mir Tafseer
+      family-names: Nayeem
+    - given-names: Sawsan
+      family-names: Alqahtani
+    - given-names: Md Tahmid Rahman
+      family-names: Laskar
+    - given-names: Tasnim
+      family-names: Mohiuddin
+    - given-names: M Saiful
+      family-names: Bari
+  collection-title: "NeurIPS 2025 Workshop on Evaluating the Evolving LLM Lifecycle: Benchmarks, Emergent Abilities, and Scaling"
+  year: 2025
+  url: "https://arxiv.org/abs/2510.09947"

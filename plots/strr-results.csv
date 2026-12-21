@@ -1,0 +1,37 @@
+tokenizer,language,strr_percent,english_strr_percent
+Aya Expanse 32B,French,48.46,93.93
+Aya Expanse 32B,German,31.62,93.66
+Aya Expanse 32B,Italian,28.37,93.73
+Aya Expanse 32B,Spanish,25.41,93.42
+Aya Expanse 32B,Hindi,4.51,93.78
+Aya Expanse 32B,Chinese,92.54,89.23
+DeepSeek-V3,French,27.67,81.48
+DeepSeek-V3,German,16.21,81.17
+DeepSeek-V3,Italian,14.59,81.40
+DeepSeek-V3,Spanish,13.07,81.28
+DeepSeek-V3,Hindi,1.18,81.33
+DeepSeek-V3,Chinese,98.61,79.00
+GPT-4o,French,32.20,88.79
+GPT-4o,German,27.69,88.62
+GPT-4o,Italian,19.22,88.80
+GPT-4o,Spanish,21.91,88.58
+GPT-4o,Hindi,9.23,89.06
+GPT-4o,Chinese,84.75,87.53
+Llama 3.1 70B,French,27.06,87.96
+Llama 3.1 70B,German,15.51,87.71
+Llama 3.1 70B,Italian,15.21,87.98
+Llama 3.1 70B,Spanish,16.56,87.76
+Llama 3.1 70B,Hindi,2.68,87.98
+Llama 3.1 70B,Chinese,85.61,82.94
+Mistral Small 24B,French,29.12,74.38
+Mistral Small 24B,German,21.05,74.12
+Mistral Small 24B,Italian,16.65,73.90
+Mistral Small 24B,Spanish,16.98,74.07
+Mistral Small 24B,Hindi,2.47,74.46
+Mistral Small 24B,Chinese,78.25,76.65
+Qwen2.5 72B,French,28.91,87.86
+Qwen2.5 72B,German,16.31,87.61
+Qwen2.5 72B,Italian,15.31,87.87
+Qwen2.5 72B,Spanish,16.56,87.65
+Qwen2.5 72B,Hindi,0.32,87.88
+Qwen2.5 72B,Chinese,97.65,82.94
