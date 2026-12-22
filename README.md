@@ -12,7 +12,9 @@
   <a href="data/">Word lists</a> · <a href="code/">Notebooks</a> · <a href="plots/">Results and plots</a> · <a href="#citation">Citation</a>
 </p>
 
-## Which words does a multilingual tokenizer keep whole?
+## How equitably do multilingual tokenizers allocate vocabulary across languages?
+
+Two people expressing the same idea in different languages can face different token costs. STRR measures how often a tokenizer keeps common words whole in each language. Comparing words with their translations reveals gaps in vocabulary coverage that an average token count can hide.
 
 Two tokenizers can average **two tokens per word** and treat the same four words very differently. Suppose one splits every word in two. The other keeps two words whole, splits one in two, and splits the last into four.
 
